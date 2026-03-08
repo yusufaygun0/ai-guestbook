@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --matrix-green: #00ff41;
+  --matrix-dim: #003b00;
+  --bg-dark: #0a0a0b;
+  --text-primary: #e4e4e7;
+  --text-muted: #71717a;
+}
+
+body {
+  @apply bg-[var(--bg-dark)] text-zinc-200 antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Terminal-style selection */
+::selection {
+  @apply bg-matrix-green/30 text-zinc-100;
+}
+
+/* Matrix-style text glow for header */
+.text-glow-matrix {
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.6), 0 0 20px rgba(0, 255, 65, 0.4);
+}
